@@ -1,0 +1,26 @@
+.light {
+  background-color: white;
+  color: black;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.dark {
+  background-color: #1e1e1e;
+  color: white;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.dark input,
+.dark textarea {
+  background-color: #333;
+  color: white;
+  border: 1px solid #777;
+}
+
+.light input,
+.light textarea {
+  background-color: white;
+  color: black;
+}

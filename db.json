@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Riz parfumé",
+      "category": "Alimentation",
+      "quantity": 25,
+      "price": 15000,
+      "alertThreshold": 5
+    },
+    {
+      "id": "2",
+      "name": "Huile végétale",
+      "category": "Alimentation",
+      "quantity": 3,
+      "price": 8000,
+      "alertThreshold": 5
+    },
+    {
+      "id": "3",
+      "name": "Savon",
+      "category": "Hygiène",
+      "quantity": 40,
+      "price": 500,
+      "alertThreshold": 10
+    }
+  ]
+}
