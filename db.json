@@ -1,14 +1,6 @@
 {
   "products": [
     {
-      "id": "1",
-      "name": "Riz parfumé",
-      "category": "Alimentation",
-      "quantity": 25,
-      "price": 15000,
-      "alertThreshold": 5
-    },
-    {
       "id": "2",
       "name": "Huile végétale",
       "category": "Alimentation",
@@ -23,6 +15,22 @@
       "quantity": 40,
       "price": 500,
       "alertThreshold": 10
+    },
+    {
+      "name": "robes",
+      "category": "Vêtements",
+      "quantity": 0,
+      "price": 2000,
+      "alertThreshold": 10,
+      "id": "LF7Q6Iz"
+    },
+    {
+      "name": "tshirt",
+      "category": "Vêtements",
+      "quantity": 22,
+      "price": 22000,
+      "alertThreshold": 23,
+      "id": "inJQJnX"
     }
   ]
 }
